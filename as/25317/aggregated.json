@@ -1,14 +1,16 @@
 {
   "asn": 25317,
   "metadata": {
-    "handle": "MB-T",
+    "handle": "AS2-TELEMK",
     "description": "TeleMark Telekommunikationsgesellschaft Mark mbH",
-    "countryCode": null,
-    "country": null,
-    "origin": "authoritative"
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
   },
   "prefixes": {
-    "ipv4": [],
-    "ipv6": []
+    "ipv4": [ "213.244.43.0/24", "213.244.44.0/22" ],
+    "ipv6": [ ]
   }
 }
