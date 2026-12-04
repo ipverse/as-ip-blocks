@@ -1,14 +1,16 @@
 {
   "asn": 44441,
   "metadata": {
-    "handle": "POSTMT",
+    "handle": "POSTMT-AS",
     "description": "SIA PostMet",
-    "countryCode": null,
-    "country": null,
-    "origin": "authoritative"
+    "countryCode": "LV",
+    "country": "Latvia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
   },
   "prefixes": {
-    "ipv4": [],
-    "ipv6": []
+    "ipv4": [ "80.233.165.0/24", "80.233.248.0/24" ],
+    "ipv6": [ ]
   }
 }
