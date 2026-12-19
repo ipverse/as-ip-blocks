@@ -2,13 +2,15 @@
   "asn": 205700,
   "metadata": {
     "handle": "ASIT-SWF",
-    "description": "IT Suedwestfalen GmbH",
-    "countryCode": null,
-    "country": null,
-    "origin": "authoritative"
+    "description": "Citadelle systems West GmbH",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
   },
   "prefixes": {
-    "ipv4": [],
-    "ipv6": []
+    "ipv4": [ "153.92.41.0/24", "153.92.47.0/24" ],
+    "ipv6": [ "2001:67c:2bdc::/48" ]
   }
 }
